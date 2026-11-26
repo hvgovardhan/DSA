@@ -152,6 +152,7 @@ Solve 300+ DSA problems and improve problem-solving skills for coding interviews
 | [0013-roman-to-integer](https://github.com/hvgovardhan/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/hvgovardhan/DSA/tree/master/0048-rotate-image) |
 | [0069-sqrtx](https://github.com/hvgovardhan/DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/hvgovardhan/DSA/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/hvgovardhan/DSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hvgovardhan/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/hvgovardhan/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -169,6 +170,7 @@ Solve 300+ DSA problems and improve problem-solving skills for coding interviews
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/hvgovardhan/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/hvgovardhan/DSA/tree/master/0118-pascals-triangle) |
 ## Counting
 |  |
@@ -224,4 +226,8 @@ Solve 300+ DSA problems and improve problem-solving skills for coding interviews
 | [0020-valid-parentheses](https://github.com/hvgovardhan/DSA/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/hvgovardhan/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/hvgovardhan/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/hvgovardhan/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
