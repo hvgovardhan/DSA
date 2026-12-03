@@ -46,6 +46,7 @@ Solve 300+ DSA problems and improve problem-solving skills for coding interviews
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/hvgovardhan/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/hvgovardhan/DSA/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/hvgovardhan/DSA/tree/master/0036-valid-sudoku) |
+| [0045-jump-game-ii](https://github.com/hvgovardhan/DSA/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/hvgovardhan/DSA/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/hvgovardhan/DSA/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/hvgovardhan/DSA/tree/master/0075-sort-colors) |
@@ -133,6 +134,7 @@ Solve 300+ DSA problems and improve problem-solving skills for coding interviews
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/hvgovardhan/DSA/tree/master/0045-jump-game-ii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/hvgovardhan/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
@@ -170,6 +172,7 @@ Solve 300+ DSA problems and improve problem-solving skills for coding interviews
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/hvgovardhan/DSA/tree/master/0045-jump-game-ii) |
 | [0070-climbing-stairs](https://github.com/hvgovardhan/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/hvgovardhan/DSA/tree/master/0118-pascals-triangle) |
 ## Counting
