@@ -189,6 +189,7 @@ Solve 300+ DSA problems and improve problem-solving skills for coding interviews
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/hvgovardhan/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/hvgovardhan/DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/hvgovardhan/DSA/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/hvgovardhan/DSA/tree/master/0242-valid-anagram) |
